@@ -92,16 +92,6 @@
         "color": "#0EA5E9",
         "totalItems": 15,
         "tag": "Commands"
-      },
-      {
-        "id": "gi1",
-        "categoryId": "Tips",
-        "title": "Tips",
-        "subtitle": "commit, push, pull, rebase, stash & more",
-        "emoji": "📟",
-        "color": "#0EA5E9",
-        "totalItems": 15,
-        "tag": "Commands"
       }
     ]
   },

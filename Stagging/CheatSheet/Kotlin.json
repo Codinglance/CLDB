@@ -114,8 +114,14 @@
           "topic": "tailrec",
           "desc": "Optimize tail-recursive function into a loop",
           "code": "tailrec fun factorial(n: Int, acc: Int = 1): Int =\n  if (n == 1) acc else factorial(n - 1, n * acc)"
-        }
-      ]
+        },
+          {
+            "topic": "listOfNotNull",
+            "desc": "Creates a read-only List containing only the non-null elements from the given arguments, automatically filtering out any null values.",
+            "code": "val name: String? = null\nval role: String? = \"Android Dev\"\n\nval result = listOfNotNull(\"Kotlin\", name, role, null)\n// result -> [Kotlin, Android Dev]"
+          }
+        ]
+
     },
     {
       "heading": "Lambdas & Higher-Order Functions",
